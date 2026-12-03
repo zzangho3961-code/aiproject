@@ -9,3 +9,4 @@ scikit-learn
 numpy
 streamlit-autorefresh
 requests
+google-genai
